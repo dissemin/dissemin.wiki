@@ -37,6 +37,7 @@ Edit `dissemin/settings.py` to change the following settings:
 - Fill the DATABASE section with the details you chose in the previous step
 - Set up the URL of your Central Authentication System in `CAS_URL`
 - Set up the SMTP parameters to send emails to authors, in the `EMAIL` section.
+- Create a `www/static` directory and set the `STATIC_ROOT` variable to the global path for this folder.
 
 You should commit these changes on a separate branch, let's call it `prod`:
 <pre>
@@ -52,11 +53,15 @@ python manage.py migrate auth
 python manage.py migrate
 </pre>
 
-Installation instructions for the tasks backend
-===============================================
+Then you can move on to [[running the web server|server]].
+
+# Optional: installing the tasks backend
+
 The backend communicates with the frontend through AMQP. The default settings are
 configured to use RabbitMQ, an AMQP server.
-# apt-get install rabbitmq-server
+<pre>
+apt-get install rabbitmq-server
+</pre>
 (this launches the rabbitmq server)
 Install Python dependencies:
 
