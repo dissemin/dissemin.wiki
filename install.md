@@ -24,9 +24,9 @@ Choose a unique database and user name (they can be identical), such as `dissemi
 <pre>
 sudo su postgres
 psql
-CREATE USER disseminENS WITH PASSWORD 'b3a55787b3adc3913c2129205821765d';
-ALTER USER disseminENS CREATEDB;
-CREATE DATABASE disseminENS WITH OWNER disseminENS;
+CREATE USER dissemin_ens WITH PASSWORD 'b3a55787b3adc3913c2129205821765d';
+ALTER USER dissemin_ens CREATEDB;
+CREATE DATABASE dissemin_ens WITH OWNER dissemin_ens;
 </pre>
 
 ## Configure the settings
@@ -43,6 +43,12 @@ You should commit these changes on a separate branch, let's call it `prod`:
 git checkout -b prod
 git add dissemin/settings.py
 commit -m "Production settings"
+</pre>
+
+## Create the database structure
+
+<pre>
+python manage.py migrate
 </pre>
 
 Installation instructions for the tasks backend
