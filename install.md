@@ -48,6 +48,7 @@ commit -m "Production settings"
 ## Create the database structure
 
 <pre>
+python manage.py migrate auth
 python manage.py migrate
 </pre>
 
