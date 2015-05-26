@@ -19,18 +19,31 @@ pip install -r requirements_frontend.txt
 </pre>
 
 ## Set up the database
+Choose a unique database and user name (they can be identical), such as `disseminENS`. Choose a strong password for your user (such as the output of `date | md5sum`).
+
 <pre>
 sudo su postgres
 psql
-CREATE USER dissemin WITH PASSWORD 'dissemin';
-ALTER USER dissemin CREATEDB;
-CREATE DATABASE dissemin WITH OWNER dissemin;
+CREATE USER disseminENS WITH PASSWORD 'b3a55787b3adc3913c2129205821765d';
+ALTER USER disseminENS CREATEDB;
+CREATE DATABASE disseminENS WITH OWNER disseminENS;
 </pre>
 
 ## Configure the settings
 
 Edit `dissemin/settings.py` to change the following settings:
-- `
+- `CORE_API_KEY` and `ROMEO_API_KEYS` are required if you want to import papers automatically from these sources. See [[this page|apikeys]] to learn how to get them.
+- Create a fresh `SERCET_KEY` (any random-looking string that you can keep secret will do)
+- Fill the DATABASE section with the details you chose in the previous step
+- Set up the URL of your Central Authentication System in `CAS_URL`
+- Set up the SMTP parameters to send emails to authors, in the `EMAIL` section.
+
+You should commit these changes on a separate branch, let's call it `prod`:
+<pre>
+git checkout -b prod
+git add dissemin/settings.py
+commit -m "Production settings"
+</pre>
 
 Installation instructions for the tasks backend
 ===============================================
