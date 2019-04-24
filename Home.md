@@ -11,9 +11,11 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week. You find the
   - Discuss about the presentation
 - [ ] PR [#701](https://github.com/dissemin/dissemin/pull/701) - What to do with OA Button
 - [ ] For OpenIng we like to create additional metadata to make the moderation process on the institutional repositories easier.
-  - Creating XSD, the target namespace should be https://dissem.in/terms/
+  - Creating XSD, the target namespace should be https://dissem.in/terms/ or similar 
   - XSD should be part of the documentation
-- [ ] Programming for deposition in institutional repositories. What to do.
+- [ ] Programming for deposition in institutional repositories. 
+  - What to do
+  - Integration into documentation
 
 ## Topics for further seances
 - [ ] Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
