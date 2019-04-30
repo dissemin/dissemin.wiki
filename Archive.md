@@ -15,8 +15,10 @@ Below is list of our meetings hold and what we discussed.
   - Creating XSD, the target namespace should be https://dissem.in/terms/ or similar 
   - XSD should be part of the documentation
   - Scheme to be presented in the documentation for repository administrators
+  - Principle: METS allows to add extra metadata in a bundle. That extra metadata is normally ignored by the target repository but it is still stored and it would be useful to use that mechanism to add some Dissemin internal metadata there, that can be used later on for maintenance. A schema for that can be added in our docs, and we can use something like "https://dissem.in/terms/" as a namespace.
 - [x] Programming for deposition in institutional repositories. 
   - Directly merge changes into master branch
   - Layer-Structure, reuse existing structure
   - requests with mocking
   - Integration into documentation for developers and repo administrators
+  - revamping the tests for the deposit protocols will require mocking HTTP requests and that could be a bit tricky for HAL since it does not use the "requests" library but "httplib", but we can refactor the depositing code to mock methods instead.
