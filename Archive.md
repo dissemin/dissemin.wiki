@@ -9,6 +9,7 @@ Below is list of our meetings hold and what we discussed.
 - [x] Issue [#577](https://github.com/dissemin/dissemin/issues/577) - More information on / advertisement of Dissemin and Open Access
   - Items to add: list of supported open repositories, more details on green OA, how many papers have been deposited, success stories.
   - Let's write the content and see the design from there!
+  - Deadline for content: 2019-05-11
 - [x] PR [#701](https://github.com/dissemin/dissemin/pull/701) - What to do with OA Button
   - Invert "Data provided by SHERPA / ROMEO" line and "Contact authors" line to make two blocks.
 - [x] For OpenIng we like to create additional metadata to make the moderation process on the institutional repositories easier.
