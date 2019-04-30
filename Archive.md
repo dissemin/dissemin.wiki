@@ -1,1 +1,22 @@
 Below is list of our meetings hold and what we discussed.
+
+## 2019-04-30
+- [x] Feedback of OpenIng regarding hosting of Dissemin
+  - OpenING is going to use our own instance.
+  - OpenING can support through servers / billing, but cannot do any donations.
+  - Possibility to host it completely at Damstadt.
+  - @beckstefan More investigation on eduGain, c.f. https://services.renater.fr/federation/index  https://services.renater.fr/federation/docs/fiches/sp_edugain_enabled 
+- [x] Issue [#577](https://github.com/dissemin/dissemin/issues/577) - More information on / advertisement of Dissemin and Open Access
+  - Items to add: list of supported open repositories, more details on green OA, how many papers have been deposited, success stories.
+  - Let's write the content and see the design from there!
+- [x] PR [#701](https://github.com/dissemin/dissemin/pull/701) - What to do with OA Button
+  - Invert "Data provided by SHERPA / ROMEO" line and "Contact authors" line to make two blocks.
+- [x] For OpenIng we like to create additional metadata to make the moderation process on the institutional repositories easier.
+  - Creating XSD, the target namespace should be https://dissem.in/terms/ or similar 
+  - XSD should be part of the documentation
+  - Scheme to be presented in the documentation for repository administrators
+- [x] Programming for deposition in institutional repositories. 
+  - Directly merge changes into master branch
+  - Layer-Structure, reuse existing structure
+  - requests with mocking
+  - Integration into documentation for developers and repo administrators
