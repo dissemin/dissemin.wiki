@@ -7,6 +7,11 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week. You find the
 ## Next meeting (2019-05-14)
 - Pin Issue [#602](https://github.com/dissemin/dissemin/issues/602)
 - Logging in RepositoryProtocol class - How does it work and relate to current logging? Change logging system here?
+- Licenses
+  - Currently licences are bound to protocols, they should be related to repositories
+  - Model for licenses?
+    - Translation of license description? Would be translation in DB -> django-modeltranslation
+- Test for Deposit - What to do? There are changes on the road.
 - PR [#694](https://github.com/dissemin/dissemin/pull/694) - Status
   - Issue #[506](https://github.com/dissemin/dissemin/issues/506)
   - Issue #[730](https://github.com/dissemin/dissemin/issues/5730)
