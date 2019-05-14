@@ -15,7 +15,8 @@ Below is list of our meetings hold and what we discussed.
     - Translation of license description? Would be translation in DB -> [django-modeltranslation](https://django-modeltranslation.readthedocs.io/en/latest/index.html)
   - Most licenses do not really need a translation
   - Move translation to Database and provide import django for initial database population from cvs
-  - Maybe use django-modeltranslation for Repository-Descriptions as well
+  - Maybe use django-modeltranslation for Repository-Descriptions as well [#364](https://github.com/dissemin/dissemin/issues/364)
+  - Issue [#761](https://github.com/dissemin/dissemin/issues/761)
 - Test for Deposit - What to do? There are changes on the road.
   - Zenodo is not activated because it requires a Zenodo API key (not mocked). Goal would be to mock API code and test deposit interfaces with that. Probably better to have many small fixtures instead of this huge fixture loading a lot of data into database.
   - New test should use their own fixtures. This makes tests more clear and is more robust to changes
