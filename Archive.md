@@ -7,7 +7,7 @@ Below is list of our meetings hold and what we discussed.
   - Current logging stores the log in the DepositRecord afterwards to make it easy to spot issues afterwards. Thus, we not print log messages to a separate file like /var/log/zenodo.log (for Zenodo deposits), because this requires access to server.
   - Failed deposits should go into Sentry because these are errors.
   - DepositRecord shall be shown an paper object.
-  - tbd by @beckstefan
+  - PR PR [#762](https://github.com/dissemin/dissemin/pull/762)
 
 - Licenses
   - Currently licences are bound to protocols, they should be related to repositories
