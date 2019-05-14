@@ -14,7 +14,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week. You find the
 - Test for Deposit - What to do? There are changes on the road.
 - PR [#694](https://github.com/dissemin/dissemin/pull/694) - Status
   - Issue #[506](https://github.com/dissemin/dissemin/issues/506)
-  - Issue #[730](https://github.com/dissemin/dissemin/issues/5730)
+  - Issue #[730](https://github.com/dissemin/dissemin/issues/730)
 - Content for start page, see PR [#736](https://github.com/dissemin/dissemin/pull/736)
 - Import from BASE seems not to work properly?!
 - Status of the imports / update on ORCID dump import etc
