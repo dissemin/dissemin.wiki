@@ -1,5 +1,37 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2019-05-14
+- Pin Issue [#602](https://github.com/dissemin/dissemin/issues/602)
+  - Pinned together with [#730](https://github.com/dissemin/dissemin/issues/730)
+- Logging in RepositoryProtocol class - How does it work and relate to current logging? Change logging system here?
+  - Current logging stores the log in the DepositRecord afterwards to make it easy to spot issues afterwards. Thus, we not print log messages to a separate file like /var/log/zenodo.log (for Zenodo deposits), because this requires access to server.
+  - Failed deposits should go into Sentry because these are errors.
+  - DepositRecord shall be shown an paper object.
+  - tbd by @beckstefan
+
+- Licenses
+  - Currently licences are bound to protocols, they should be related to repositories
+  - Model for licenses?
+    - Translation of license description? Would be translation in DB -> [django-modeltranslation](https://django-modeltranslation.readthedocs.io/en/latest/index.html)
+  - Most licenses do not really need a translation
+  - Move translation to Database and provide import django for initial database population from cvs
+  - Maybe use django-modeltranslation for Repository-Descriptions as well
+- Test for Deposit - What to do? There are changes on the road.
+  - Zenodo is not activated because it requires a Zenodo API key (not mocked). Goal would be to mock API code and test deposit interfaces with that. Probably better to have many small fixtures instead of this huge fixture loading a lot of data into database.
+  - New test should use their own fixtures. This makes tests more clear and is more robust to changes
+- PR [#694](https://github.com/dissemin/dissemin/pull/694) - Status
+  - Issue #[506](https://github.com/dissemin/dissemin/issues/506)
+  - Issue #[730](https://github.com/dissemin/dissemin/issues/730)
+  - Quite high priority, lot of complains about this. This would provide a fix for Papers objects showing with an ORCID badge but not appearing in a Researcher's profile. Antonin is on it :)
+- Import from BASE seems not to work properly?!
+  - At the moment, the main issue is the speed at which we import papers (about 30-50 papers / seconds, quite slow). Ongoing work with cha on how to speed up things, by working on the database ingestion. We currently make a lot of round trips between Python code and the database. Hoping that the first big speed up will come from checking in batched papers in the database.
+  - We use the dump from BASE because we are quite far behind. The idea afterwards is to use the API. The import from the API broke at some point and we are now massively behind.
+  - We now have a sandbox at sandbox.dissem.in with similar hardware and setup as we have in production, so we can try things easily with it.
+- Status of the imports / update on ORCID dump import etc
+  - BASE dump in progress (see above), ORCID dump, Crossref, Unpaywall (imported).
+  - ORCID should be imported after Crossref is completely finished. ORCID dump only uses ORCID metadata which are often incomplete (authors in particular).
+  - DOI is currently completely ignored in ORCID dump ingestion. Papers are only merged based on merging heuristics and available metadata.
+
 ## 2019-04-30
 
 - [x] Feedback of OpenIng regarding hosting of Dissemin
