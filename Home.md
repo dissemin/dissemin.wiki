@@ -11,6 +11,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week. You find the
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
+- Presenting ideas and progress on new DB-Layout
 - ...
 
 ## Follow up meetings are
