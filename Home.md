@@ -6,7 +6,8 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week. You find the
 
 ## Next meeting (2019-05-28)
 - Content for start page, see PR [#736](https://github.com/dissemin/dissemin/pull/736)
-- ...
+  - Diagram how easy it is to deposit with Dissemin
+- OaiSources - How do they work?
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
