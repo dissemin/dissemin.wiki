@@ -1,5 +1,18 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2019-05-28
+
+* Content for start page, see PR #736
+    * Edition of the text on \url{https://annuel.framapad.org/p/Dissemin-frontpage} collaboratively
+    * We agree on the overall length of the text, just comments on wording etc
+    * Start to work on design to present at next developer meeting
+
+* Diagram how easy it is to deposit with Dissemin
+    * Simple flow "Name / ORCID" > PDF > "Deposit complete"
+
+* Discussion on OaiSources
+
+
 ## 2019-05-14
 - Pin Issue [#602](https://github.com/dissemin/dissemin/issues/602)
   - Pinned together with [#730](https://github.com/dissemin/dissemin/issues/730)
