@@ -9,8 +9,12 @@ Below is list of our meetings hold and what we discussed.
 
 * Diagram how easy it is to deposit with Dissemin
     * Simple flow "Name / ORCID" > PDF > "Deposit complete"
+    * Simple flow chart for deposit
+    * https://hessenbox.tu-darmstadt.de/files/MjZ4ZGROUERyZFNBOHphblJSVlll
+    * Flow charts will be created by TU Darmstadt
 
 * Discussion on OaiSources
+  * How they work, what they do
 
 
 ## 2019-05-14
