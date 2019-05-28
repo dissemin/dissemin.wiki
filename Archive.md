@@ -3,7 +3,7 @@ Below is list of our meetings hold and what we discussed.
 ## 2019-05-28
 
 * Content for start page, see PR #736
-    * Edition of the text on \url{https://annuel.framapad.org/p/Dissemin-frontpage} collaboratively
+    * Edition of the text on https://annuel.framapad.org/p/Dissemin-frontpage collaboratively
     * We agree on the overall length of the text, just comments on wording etc
     * Start to work on design to present at next developer meeting
 
