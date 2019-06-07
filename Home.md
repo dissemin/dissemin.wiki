@@ -11,6 +11,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
   - TUDA has fotopool and contract with professional icon designer
   - Migrate to Bootstrap 4
 - Model for metadata
+- Change Codacy criteria
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
