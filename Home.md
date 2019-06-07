@@ -6,6 +6,11 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 ## Next meeting (2019-06-11)
 - Design for start page, see PR [#736](https://github.com/dissemin/dissemin/pull/736)
+  - Will be delayed, because implementation of protocol got priority
+  - Issues with Bootstrap 3: Vertical alignment in columns not supported and solutions break mobile support
+  - TUDA has fotopool and contract with professional icon designer
+  - Migrate to Bootstrap 4
+- Model for metadata
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
