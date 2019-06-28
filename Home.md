@@ -4,12 +4,13 @@ We hold regular meetings for developers of Dissemin. Everyone is invited to join
 
 The meeting is held on Tuesday 9am to 10am CEST in every even week at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials. You find the next dates below. 
 
-## 2019-07-09
-- ...
+## 2019-07-02
+- Presenting ideas and progress on new DB-Layout
+- Start page redesign (PR #779)
+- Watch list / Todo list / library accounts
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
-- Presenting ideas and progress on new DB-Layout
 - ...
 
 ## Follow up meetings are
