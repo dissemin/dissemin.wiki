@@ -1,5 +1,11 @@
 Below is list of our meetings hold and what we discussed.
 
+
+## 2019-07-02
+- Presenting ideas and progress on new DB-Layout
+- Start page redesign (PR #779)
+- Watch list / Todo list / library accounts
+
 ## 2019-06-11
 - Design for start page, see PR [#736](https://github.com/dissemin/dissemin/pull/736)
   - Will be delayed, because implementation of protocol got priority
