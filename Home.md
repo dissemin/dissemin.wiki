@@ -11,6 +11,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
+- Icons for the start page: what should they look like?
 - ...
 
 ## Follow up meetings are
