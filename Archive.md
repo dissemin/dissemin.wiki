@@ -1,7 +1,6 @@
 Below is list of our meetings hold and what we discussed.
 
 ## 2019-07-23
-- Watch list / Todo list / 
 - Library accounts
   - Intended for the usage of institutions, that upload on behalf of their researchers
   - Use djangos custom login, as these do not have ORCID, or get a shibboleth account from their it service departement
@@ -16,6 +15,8 @@ Below is list of our meetings hold and what we discussed.
     - Use maybe different colour (including change of dissemin-blue)
     - Maybe less colours
     - First jumbotron with search field should be catchy
+    - Put piechart with legend in light grey box with rounded corners for better contrast, as we currently use more or less every colour
+    - Bigger piechart
   - Colour chooser tool: GPick. Has also some fivetone and fourtone models, not just sixtone
 
 ## 2019-07-02
