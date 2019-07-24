@@ -1,5 +1,22 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2019-07-23
+- Watch list / Todo list / 
+- Library accounts
+  - Intended for the usage of institutions, that upload on behalf of their researchers
+  - Use djangos custom login, as these do not have ORCID, or get a shibboleth account from their it service departement
+- Todo list
+  - Save a list of publications to upload them later
+  - Considered as not so useful (most user upload right now, list of own publications exists + oa filter, motivates procrastination of upload, feature to be explained to the user, integration into UI)
+  - Concept could be: Divide users into researchers and support staff (e.g. secretary), the last group has a todo list available
+  - Discussion of concept is in OpenIng
+- Start page
+  - Antonin ask some colleagues concerning colours
+  - Ideas:
+    - Use maybe different colour (including change of dissemin-blue)
+    - Maybe less colours
+    - First jumbotron with search field should be catchy
+  - Colour chooser tool: GPick. Has also some fivetone and fourtone models, not just sixtone
 
 ## 2019-07-02
 - Presenting ideas and progress on new DB-Layout
