@@ -4,6 +4,12 @@ We hold regular meetings for developers of Dissemin. Everyone is invited to join
 
 The meeting is held on Tuesday 9am to 10am CEST in every even week at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials. You find the next dates below. 
 
+# Background
+
+Regular meetings started after the [OpenIng](http://opening-projekt.rz.tu-bs.de/index.php/2019/01/31/opening-treffen-der-verbundpartner-an-der-tu-darmstadt/) project in Germany began working on Dissemin.
+
+# Agenda
+
 ## 2019-08-06
 - Thoughts and Decisions on new DB Layout
 - Feedback on start page design
