@@ -10,10 +10,11 @@ Regular meetings started after the [OpenIng](http://opening-projekt.rz.tu-bs.de/
 
 # Agenda
 
-## 2019-08-06
+## 2019-08-20
 - Thoughts and Decisions on new DB Layout
 - Feedback on start page design
-- Icons for the start page: what should they look like? 
+- Icons for the start page: what should they look like?
+- eduGAIN
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
@@ -24,9 +25,8 @@ Regular meetings started after the [OpenIng](http://opening-projekt.rz.tu-bs.de/
 
 ## Follow up meetings are
 
-* 2019-08-06
-* 2019-08-20
 * 2019-09-03
+* 2019-10-15
 
 ## Archive
 
