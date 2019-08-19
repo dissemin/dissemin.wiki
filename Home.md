@@ -16,6 +16,7 @@ Regular meetings started after the [OpenIng](http://opening-projekt.rz.tu-bs.de/
 - Icons for the start page: what should they look like?
 - eduGAIN
 - German translations & OA Tage Hannover
+- Dissemin blog text about OpenIng
 
 ## Topics for further seances
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
