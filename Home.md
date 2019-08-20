@@ -6,7 +6,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 # Agenda
 
-## 2019-08-29
+## 2019-08-29 (extra meeting)
 - Decide for colours on new start page
 - Decide for Icons on new start page
 
