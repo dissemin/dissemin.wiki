@@ -1,5 +1,23 @@
 Below is list of our meetings hold and what we discussed.
 
+
+## 2019-08-20
+- Feedback on start page design
+  - Less colours
+  - No margin
+  - Change padding
+  - Last draft: https://framapic.org/S5aoewThJIiB/DQ2bA9nvfyFb.png
+  - Done by Lucas  - Discuss in next meeting colours and decide which icons to use
+  - Try to get it done by 2019-09-29, so that it can be shown on OA Days Hannover
+- eduGAIN
+  - Stefan writes letter for Antonin who applies on UK federation
+  - Technical installation will be done by Stefan
+  - Antonin moves sandbox.dissem.in to another server, so that it does not use same apache as production
+- German translations & OA Tage Hannover
+  - Some translations are going on before Hannover, making deploying necessary more often
+- Dissemin blog text about OpenIng
+  - Stefan writes a draft
+
 ## 2019-07-23
 - Library accounts
   - Intended for the usage of institutions, that upload on behalf of their researchers
