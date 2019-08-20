@@ -4,21 +4,14 @@ We hold regular meetings for developers of Dissemin. Everyone is invited to join
 
 The meeting is held on Tuesday 9am to 10am CEST in every even week at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials. You find the next dates below. 
 
-# Background
-
-Regular meetings started after the [OpenIng](http://opening-projekt.rz.tu-bs.de/index.php/2019/01/31/opening-treffen-der-verbundpartner-an-der-tu-darmstadt/) project in Germany began working on Dissemin.
-
 # Agenda
 
-## 2019-08-20
-- Thoughts and Decisions on new DB Layout
-- Feedback on start page design
-- Icons for the start page: what should they look like?
-- eduGAIN
-- German translations & OA Tage Hannover
-- Dissemin blog text about OpenIng
+## 2019-08-29
+- Decide for colours on new start page
+- Decide for Icons on new start page
 
 ## Topics for further seances
+- Thoughts and Decisions on new DB Layout
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
 - Migration to Bootstrap 4
   - Bootstrap 3 is rather old and the new version has a lot of advantages
@@ -33,3 +26,7 @@ Regular meetings started after the [OpenIng](http://opening-projekt.rz.tu-bs.de/
 ## Archive
 
 You can find short summaries of each meeting in our [[archive]].
+
+# Background
+
+Regular meetings started after the [OpenIng](http://opening-projekt.rz.tu-bs.de/index.php/2019/01/31/opening-treffen-der-verbundpartner-an-der-tu-darmstadt/) project in Germany began working on Dissemin.
