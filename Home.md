@@ -16,6 +16,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 - Migration to Bootstrap 4
   - Bootstrap 3 is rather old and the new version has a lot of advantages
   - Opportunity to make pages more "bootstrappy", i.e. rely more on container, rows and cols, use less "hacks" for mobile devices, would reduce maintenance
+- Special things to present at OA-Tage Hannover
 - ...
 
 ## Follow up meetings are
