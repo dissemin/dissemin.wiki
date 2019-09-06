@@ -1,6 +1,12 @@
 Below is list of our meetings hold and what we discussed.
 
 
+## 2019-08-29 (extra meeting)
+- Decide for colours on new start page
+  - Fine
+- Decide for Icons on new start page
+  - We choose some ideas from our pool.
+
 ## 2019-08-20
 - Feedback on start page design
   - Less colours
