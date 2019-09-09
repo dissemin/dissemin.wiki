@@ -11,6 +11,10 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
   - Can more or less do what we want
   - Proposes one big graphic, including everything
   - Likes to tell a story
+- Implementation
+  - Fonts
+  - Partners
+  - Graphics
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
