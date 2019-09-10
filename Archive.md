@@ -1,5 +1,15 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2019-09-10
+- Feedback from Designer
+  - We can more or less do what we want
+  - Proposes one big graphic, including everything
+  - Likes to tell a story
+  - We followed some of his ideas
+- Implementation
+  - Fonts
+  - Partners
+  - Graphics
 
 ## 2019-08-29 (extra meeting)
 - Decide for colours on new start page
