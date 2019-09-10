@@ -6,15 +6,8 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 # Agenda
 
-## 2019-09-10
-- Feedback from Designer
-  - Can more or less do what we want
-  - Proposes one big graphic, including everything
-  - Likes to tell a story
-- Implementation
-  - Fonts
-  - Partners
-  - Graphics
+## 2019-10-15
+ - tbd.
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
@@ -28,7 +21,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 ## Follow up meetings are
 
-* 2019-10-15
+* 2019-10-29
 
 ## Archive
 
