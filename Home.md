@@ -14,6 +14,8 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 - Adding new repository
   - Some standard steps are required
   - Organisation of process would be nice (checklist)
+- SHERPA/RoMEO API v2
+  - https://github.com/dissemin/dissemin/issues/776
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
