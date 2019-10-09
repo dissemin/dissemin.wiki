@@ -7,6 +7,8 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 # Agenda
 
 ## 2019-10-15
+- Short review of OA Days at Hannover
+  - Lot of interest in Dissemin (due to advertisement), roughly 50 persons
 - eduGAIN
   - What's the status?
 - Migration to Bootstrap 4
