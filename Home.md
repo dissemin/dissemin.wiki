@@ -16,7 +16,8 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 ## Follow up meetings are
 
-* 2019-10-29
+* 2019-11-12
+* 2019-11-29
 
 ## Archive
 
