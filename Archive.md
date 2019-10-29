@@ -1,5 +1,12 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2019-10-29
+- Bootstrap 4
+  - Centralize all urls in `dissemin/urls.py`
+  - Rely entirely on JS for search as we require JS anyway for ORCID and the deposition
+- ReseachGate
+  - Status is OA, since its available
+  - Might get cleaned at some point in time, but no decision today
 
 ## 2019-10-15
 - Short review of OA Days at Hannover
