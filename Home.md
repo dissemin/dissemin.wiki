@@ -6,10 +6,8 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 # Agenda
 
-## 2019-10-29
-* Status of BS4
-* ResearchGate (and legal issues)
-
+## 2019-11-12
+- tbd
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
