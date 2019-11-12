@@ -1,5 +1,12 @@
 Below is list of our meetings hold and what we discussed.
 
+
+## 2019-11-12
+- Update CrossRef (look for #777)
+- Update BASE (Extend PR #760)
+- TUPrints on production not before 2019-11-18 (also, new letter of declaration required by TUDA)
+- eduGAIN: No response since last time, ask them again
+
 ## 2019-10-29
 - Bootstrap 4
   - Centralize all urls in `dissemin/urls.py`
