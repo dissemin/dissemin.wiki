@@ -7,7 +7,10 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 # Agenda
 
 ## 2019-11-12
-- tbd
+- Update CrossRef (look for #777)
+- Update BASE (Extend PR #760)
+- TUPrints on production not before 2019-11-18 (also, new letter of declaration required by TUDA)
+- eduGAIN: No response since last time, ask them again
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
@@ -17,8 +20,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 ## Follow up meetings are
 
-* 2019-11-12
-* 2019-11-29
+* 2019-12-10
 
 ## Archive
 
