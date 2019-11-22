@@ -7,7 +7,14 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 # Agenda
 
 ## 2019-11-26
-- tbd.
+- eduGAIN
+- Bootstrap4 on Sandbox
+  - Finished, some testing would be nice, to fix some bugs
+- Production
+  - Issue with UploadedPDF object in Admin interface on DepositRecord (HTTP 503)
+- Publicationtypes
+  - CrossRef almost OK
+  - dx.doi.org not really OK
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
