@@ -17,6 +17,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
   - dx.doi.org not really OK
   - Fix import by DOI
   - How long does `doi-cache.dissem.in` cache?
+- DataCite has API and can do bulks
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
