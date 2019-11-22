@@ -15,6 +15,8 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 - Publicationtypes
   - CrossRef almost OK
   - dx.doi.org not really OK
+  - Fix import by DOI
+  - How long does `doi-cache.dissem.in` cache?
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
