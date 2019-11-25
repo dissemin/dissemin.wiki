@@ -19,5 +19,14 @@ The first thing is to choose a suitable protocol. This is connected with the met
 
 - [ ] Configuration on production
   - [ ] Configure repository with necessary settings
+    - [ ] Name
+    - [ ] Description
+    - [ ] Url
+    - [ ] Logo
+    - [ ] Credentials
+    - [ ] Abstract required
+    - [ ] Subject classification (DDC)
+    - [ ] Embargo
+    - [ ] Licenses
   - [ ] Simple tests
   - [ ] Write some news
