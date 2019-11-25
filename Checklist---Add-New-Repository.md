@@ -29,4 +29,4 @@ The first thing is to choose a suitable protocol. This is connected with the met
     - [ ] Embargo
     - [ ] Licenses
   - [ ] Simple tests
-  - [ ] Write some news
+ - [ ] Write some news
