@@ -13,6 +13,8 @@ The first thing is to choose a suitable protocol. This is connected with the met
   - [ ] Letter of declaration
   - [ ] Update deposit status working
 
+- [ ] Repository does ingest metadata and the document
+
 - [ ] Tests on sandbox
   - [ ] Configure repository
   - [ ] Check upload on some sample publications
