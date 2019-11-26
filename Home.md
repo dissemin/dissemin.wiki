@@ -6,17 +6,10 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 # Agenda
 
-## 2019-11-26
-- Bootstrap4 on Sandbox
-  - Finished, some testing would be nice, to fix some bugs
-- Production
-  - Issue with UploadedPDF object in Admin interface on DepositRecord (HTTP 503)
-- Publicationtypes
-  - CrossRef almost OK
-  - dx.doi.org not really OK
-  - Fix import by DOI
-  - How long does `doi-cache.dissem.in` cache?
-- DataCite has API and can do bulks
+## 2019-12-13
+* tbd
+* ...
+
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
@@ -26,7 +19,7 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 ## Follow up meetings are
 
-* 2019-12-10
+* tba
 
 ## Archive
 
