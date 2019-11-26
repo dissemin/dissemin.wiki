@@ -1,5 +1,18 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2019-11-26
+- Bootstrap4 on Sandbox
+  - Finished, some testing would be nice, to fix some bugs
+    - Some fixes
+- Production
+  - Issue with UploadedPDF object in Admin interface on DepositRecord (HTTP 503)
+    - Fix by not fetching all UploadedPDFs
+- Publicationtypes
+  - CrossRef almost OK
+  - dx.doi.org not really OK
+  - Fix import by DOI
+  - How long does `doi-cache.dissem.in` cache?
+- DataCite has API and can do bulks
 
 ## 2019-11-12
 - Update CrossRef (look for #777)
