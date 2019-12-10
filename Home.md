@@ -7,7 +7,11 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 # Agenda
 
 ## 2019-12-13
-* tbd
+* Review about collaboration
+* CrossRef / Citeproc
+* eduGAIN
+* BASE import has bug concerning Publikation types
+* Future of developer meetings
 * ...
 
 
