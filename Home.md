@@ -8,13 +8,19 @@ The meeting is held on Tuesday 9am to 10am CEST in every even week at https://co
 
 ## 2019-12-13
 * Review about collaboration
-* Localisation
-* Speed of start page
-* CrossRef / Citeproc
-* eduGAIN
-* BASE import has bug concerning Publikation types
 * Future of developer meetings
-* ...
+  * If there is need, we do them
+  * Try with once a month
+* Localisation
+  * Documentation on localisation cause of Vinaigrette
+* Speed of start page
+  * Try with better index
+  * Currently caching entire page
+* CrossRef / Citeproc
+  * Add CrossRef batch for big ORCID profiles
+* BASE import has bug concerning Publication types
+* eduGAIN
+ * No news
 
 
 ## Topics for further seances
