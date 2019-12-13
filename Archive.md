@@ -1,5 +1,21 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2019-12-13
+* Review about collaboration
+* Future of developer meetings
+  * If there is need, we do them
+  * Try with once a month
+* Localisation
+  * Documentation on localisation cause of Vinaigrette
+* Speed of start page
+  * Try with better index
+  * Currently caching entire page
+* CrossRef / Citeproc
+  * Add CrossRef batch for big ORCID profiles
+* BASE import has bug concerning Publication types
+* eduGAIN
+  * No news
+
 ## 2019-11-26
 - Bootstrap4 on Sandbox
   - Finished, some testing would be nice, to fix some bugs
