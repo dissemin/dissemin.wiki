@@ -2,25 +2,15 @@
 
 We hold regular meetings for developers of Dissemin. Everyone is invited to join and discuss! :-)
 
-The meeting is held on Tuesday 9am to 10am CEST in every even week at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials. You find the next dates below. 
+Wit beginning of 2020 we plan for one meeting per month.
+
+The dates are going to be announced.
+
+The meeting is held at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials. You find the next dates below. 
 
 # Agenda
+* tba
 
-## 2019-12-13
-* Review about collaboration
-* Future of developer meetings
-  * If there is need, we do them
-  * Try with once a month
-* Localisation
-  * Documentation on localisation cause of Vinaigrette
-* Speed of start page
-  * Try with better index
-  * Currently caching entire page
-* CrossRef / Citeproc
-  * Add CrossRef batch for big ORCID profiles
-* BASE import has bug concerning Publication types
-* eduGAIN
- * No news
 
 
 ## Topics for further seances
