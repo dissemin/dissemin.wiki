@@ -17,7 +17,7 @@ The meeting is held at https://conf.dfn.de/webapp/conference/97969053. Please ge
 - Thoughts and Decisions on new DB Layout
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
 - Technical scope of eduGAIN (SAML, Shibboleth etc.)
-- ...
+- Article in code4lib
 
 ## Follow up meetings are
 
