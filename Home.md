@@ -9,15 +9,18 @@ The dates are going to be announced.
 The meeting is held at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials. You find the next dates below. 
 
 # Agenda
-* tba
 
-
+## tba
+- Technical scope of eduGAIN (SAML, Shibboleth etc.)
+- Design decisions for Shibboleth
+- Article in code4lib
+- Remove OaiRecords with source ResearchGate
+- OpenIng and its repositories
+- Improve current design
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
-- Technical scope of eduGAIN (SAML, Shibboleth etc.)
-- Article in code4lib
 
 ## Follow up meetings are
 
