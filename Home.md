@@ -10,7 +10,7 @@ The meeting is held at https://conf.dfn.de/webapp/conference/97969053. Please ge
 
 # Agenda
 
-## tba
+## 2020-03-10, 10 am CET
 - Technical scope of eduGAIN (SAML, Shibboleth etc.)
 - Design decisions for Shibboleth
 - Article in code4lib
