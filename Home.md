@@ -10,13 +10,8 @@ The meeting is held at https://conf.dfn.de/webapp/conference/97969053. Please ge
 
 # Agenda
 
-## 2020-03-10, 10 am CET
-- Technical scope of eduGAIN (SAML, Shibboleth etc.)
-- Design decisions for Shibboleth
-- Article in code4lib
-- Remove OaiRecords with source ResearchGate
-- OpenIng and its repositories
-- Improve current design
+## tba
+- 
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
