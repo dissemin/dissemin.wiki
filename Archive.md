@@ -1,5 +1,21 @@
 Below is list of our meetings hold and what we discussed.
 
+## 2020-03-10, 10 am CET
+- Technical scope of eduGAIN (SAML, Shibboleth etc.)
+- Design decisions for Shibboleth
+  - We use one entityID for production and sandbox, since they run on hte same apache
+- OpenIng and its repositories
+  - TUprints done
+  - Braunschweig and Stuttgart develop on their repos to ingest the deposit from dissemin
+- Article in code4lib
+  - Stefan will start a draft
+  - Content should be: Historical part, how we merge papers, evaluation of deposits, description how deposits work
+- Remove OaiRecords with source ResearchGate
+  - Should be discussed with all the team
+- Improve current design
+  - Define a font instead of using standard font
+  - Ask for precise changes, maybe Stefan can implement them
+
 ## 2019-12-13
 * Review about collaboration
 * Future of developer meetings
