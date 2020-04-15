@@ -8,10 +8,11 @@ The first thing is to choose a suitable protocol. This is connected with the met
 
 Then, some testing is done and finally the repository will be fully configured on production.
 
-- [ ] Repository does ingest metadata and the document
-  - [ ] Metadaformat choosen and
-  - [ ] Additional Metadata (i.e. user Forms)
-  - [ ] Ingest of repository response
+- [ ] Repository does ingest metadata and document
+  - [ ] Metadaformat choosen
+  - [ ] Additional Metadata defined (i.e. user Forms)
+  - [ ] Ingest of metadata / document in repository
+  - [ ] Ingest of repository response in Dissemin
   - [ ] Update deposit status working
 
 - [ ] Tests on sandbox
