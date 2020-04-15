@@ -6,14 +6,13 @@ Adding a new repository to Dissemin involves standard steps.
 
 The first thing is to choose a suitable protocol. This is connected with the metadata that are going to delivered, i.e. if the repository requires additional information from the user.
 
-- [ ] Protocol satisfies requirements
-  - [ ] Metadaformat choosen and running
-  - [ ] Additional Metadata (i.e. user Forms)
-  - [ ] Ingest of repository response
-  - [ ] Letter of declaration
-  - [ ] Update deposit status working
+Then, some testing is done and finally the repository will be fully configured on production.
 
 - [ ] Repository does ingest metadata and the document
+  - [ ] Metadaformat choosen and
+  - [ ] Additional Metadata (i.e. user Forms)
+  - [ ] Ingest of repository response
+  - [ ] Update deposit status working
 
 - [ ] Tests on sandbox
   - [ ] Configure repository
@@ -26,9 +25,19 @@ The first thing is to choose a suitable protocol. This is connected with the met
     - [ ] Url
     - [ ] Logo
     - [ ] Credentials
+    - [ ] Update status URL
     - [ ] Abstract required
     - [ ] Subject classification (DDC)
     - [ ] Embargo
     - [ ] Licenses
+    - [ ] Letter of declaration
+      - [ ] Generation
+      - [ ] Text heading
+      - [ ] Text body
+      - [ ] Text download
+    - [ ] Green Open Access Service
+      - [ ] Text heading
+      - [ ] Text body
+      - [ ] Learn more url
   - [ ] Simple tests
  - [ ] Write some news
