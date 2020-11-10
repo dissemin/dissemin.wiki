@@ -1,25 +1,12 @@
 # Regular Web Meeting
 
-We hold regular meetings for developers of Dissemin. Everyone is invited to join and discuss! :-)
+Regular meetings for developers of Dissemin were held in 2020.
 
-Wit beginning of 2020 we plan for one meeting per month.
-
-The dates are going to be announced.
-
-The meeting is held at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials. You find the next dates below. 
-
-# Agenda
-
-## tba
-- 
+The meetings were held at https://conf.dfn.de/webapp/conference/97969053. Please get in contact with us for the login credentials.
 
 ## Topics for further seances
 - Thoughts and Decisions on new DB Layout
 - Issue [#696](https://github.com/dissemin/dissemin/issues/696) - Search fields
-
-## Follow up meetings are
-
-* tba
 
 ## Archive
 
